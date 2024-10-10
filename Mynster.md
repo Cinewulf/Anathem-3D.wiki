@@ -2,7 +2,7 @@
 
 Especially the chancel is described as a well of light. This style fits the [description of French Gothic architecture](https://www.reddit.com/r/Gothic/comments/gh5bog/comment/fq75f87/).
 
-Naves height is given with almost 200 ft – which is _tall_! Here is Beauvais Cathedral at (nave) 156 ft:<br>
+The naves’ height is given with almost 200 ft – which is _tall_! Here is Beauvais Cathedral at (nave) 156 ft, at the upper end of existing cathedral heights – still a fifth smaller than Edhar:<br>
 <img width="258" alt="{DC57BB14-A818-4488-8F98-0AB133B467B9}" src="https://github.com/user-attachments/assets/2e13098b-c6a8-4294-b45d-cd0986216b88">
 <br>from the Myles Zhang model, see [examples below](#french-gothic-architecture)
 

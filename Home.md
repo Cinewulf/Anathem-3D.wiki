@@ -9,6 +9,9 @@ This organizes the facts of the novel text by location, and adds references and 
 # Concent
 
 - [[Mynster]]
+  - [[chancel]]
+    - [[Great Naves]]
+    - [[Corners]]
   - Praesidium
     - [[starhenge]]
 

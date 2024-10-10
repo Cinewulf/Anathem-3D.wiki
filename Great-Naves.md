@@ -8,7 +8,14 @@
 - Height: Almost 200 ft
 
 
-## Design Derivation
+# Examples
+
+## Floorplans, Cross-sections
+
+- Beauvais Cathedral choir, transverse section of westernmost bay<br>from Stephen Murray: [Plotting Gothic: A Paradox](https://www.researchgate.net/publication/307780469_Plotting_Gothic_A_Paradox)<br>
+![Beauvais-Cathedral-choir-transverse-section-of-westernmost-bay-Source-author](https://github.com/user-attachments/assets/2895d102-d94a-4930-b2d1-a26c55c286a5)
+
+# Design Derivation
 
 Comfortable **seating** (see references doc) 
 - for about 500 people (let’s assume 503 as that is a prime number)
@@ -266,9 +273,3 @@ Creating a fantasy church nave that mirrors medieval Gothic architecture while c
 - **It allows for additional architectural features like side chapels or extended aisles.**
 - **The larger area per person could accommodate future growth or additional functions.**
 
-# Examples
-
-## Floorplans, Cross-sections
-
-- Beauvais Cathedral choir, transverse section of westernmost bay<br>from Stephen Murray: [Plotting Gothic: A Paradox](https://www.researchgate.net/publication/307780469_Plotting_Gothic_A_Paradox)<br>
-![Beauvais-Cathedral-choir-transverse-section-of-westernmost-bay-Source-author](https://github.com/user-attachments/assets/2895d102-d94a-4930-b2d1-a26c55c286a5)

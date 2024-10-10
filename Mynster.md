@@ -2,6 +2,10 @@
 
 Especially the chancel is described as a well of light. This style fits the [description of French Gothic architecture](https://www.reddit.com/r/Gothic/comments/gh5bog/comment/fq75f87/).
 
+Naves height is given with almost 200 ft – which is _tall_! Here is Beauvais Cathedral at (nave) 156 ft:<br>
+<img width="374" alt="{5D17267B-E8E5-4737-A885-83DE919881E1}" src="https://github.com/user-attachments/assets/1956c9ad-b03b-47c5-b969-90021ee47bd8">
+
+
 Comparison: Marion E. Robert: <i>Salisbury Project</i> > Cathedral Model > [Understanding Architectural Space](https://salisbury.art.virginia.edu/uva10312602412501.html) – [English vs. French Gothic style](https://salisbury.art.virginia.edu/uva10312602956714.html):<br>
 ![](https://salisbury.art.virginia.edu/images/model/english/image/english.jpg) ![](https://salisbury.art.virginia.edu/images/model/english/image/french.jpg)
 

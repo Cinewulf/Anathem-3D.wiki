@@ -2,7 +2,7 @@
 
 Especially the chancel is described as a well of light. This style fits the [description of French Gothic architecture](https://www.reddit.com/r/Gothic/comments/gh5bog/comment/fq75f87/).
 
-Comparison: Marion E. Robert: <i>Salisbury Project</i> > Cathedral Model > [Understanding Architectural Space](https://salisbury.art.virginia.edu/uva10312602412501.html) – [English vs. French Gothic style](https://salisbury.art.virginia.edu/uva10312602956714.html):
+Comparison: Marion E. Robert: <i>Salisbury Project</i> > Cathedral Model > [Understanding Architectural Space](https://salisbury.art.virginia.edu/uva10312602412501.html) – [English vs. French Gothic style](https://salisbury.art.virginia.edu/uva10312602956714.html):<br>
 ![](https://salisbury.art.virginia.edu/images/model/english/image/english.jpg) ![](https://salisbury.art.virginia.edu/images/model/english/image/french.jpg)
 
 ## Features

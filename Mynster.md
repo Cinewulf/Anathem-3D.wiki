@@ -3,7 +3,7 @@
 Especially the chancel is described as a well of light. This style fits the [description of French Gothic architecture](https://www.reddit.com/r/Gothic/comments/gh5bog/comment/fq75f87/).
 
 ## Features
-- chancel below Præsidium
+- [[chancel]] below [[Præsidium]]
 - 4 [[Great Naves]]
 - 4 [[Corners]]
 

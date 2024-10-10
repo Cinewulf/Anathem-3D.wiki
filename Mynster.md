@@ -14,7 +14,7 @@ Comparison: Marion E. Robert: <i>Salisbury Project</i> > Cathedral Model > [Unde
 
 ## French Gothic Architecture
 
-- <b>Sketchfab interactive 3D model view</b>: [Beauvais Cathedral](https://sketchfab.com/3d-models/beauvais-cathedral-3ba647a9a529441296260be041e16a06) by [Myles Zhang](https://www.myleszhang.org/2021/12/25/beauvais-cathedral/)<br>![](https://www.myleszhang.org/files/2021/12/Beauvais-in-1600s-Proposed-North-e1657227049445.png)
+- Beauvais Cathedral: [Sketchfab interactive 3D model view](https://sketchfab.com/3d-models/beauvais-cathedral-3ba647a9a529441296260be041e16a06) by [Myles Zhang](https://www.myleszhang.org/2021/12/25/beauvais-cathedral/)<br>![](https://www.myleszhang.org/files/2021/12/Beauvais-in-1600s-Proposed-North-e1657227049445.png)
 - Baidax: [Cathédrale Saint-Pierre de Beauvais](https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Saint-Pierre_de_Beauvais_(1).jpg)<br>![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Cath%C3%A9drale_Saint-Pierre_de_Beauvais_%281%29.jpg/640px-Cath%C3%A9drale_Saint-Pierre_de_Beauvais_%281%29.jpg)
 - BB 22385: [Cathédrale, Amiens](https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale,_AmiensTP.JPG)<br>![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Cath%C3%A9drale%2C_AmiensTP.JPG/640px-Cath%C3%A9drale%2C_AmiensTP.JPG)
 - Sonia Shkolyar: [Русский: Собор Ам'єнської Богоматері8](https://commons.wikimedia.org/wiki/File:78687979%D0%B5.jpg)<br>![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/78687979%D0%B5.jpg/479px-78687979%D0%B5.jpg)

@@ -1,3 +1,7 @@
+# Mynster
+- 4 [[Great Naves]]
+- 4 [[Corners]]
+
 # Examples
 
 ## (almost) fourfold symmetric temple structures
